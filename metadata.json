@@ -1,0 +1,7 @@
+{
+  "name": "Vocalis AI",
+  "description": "An AI-powered Vocal Health Intelligence System optimized for high-performance mobile displays, providing vocal screening, fatigue detection, and recovery exercises.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
